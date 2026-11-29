@@ -1,0 +1,9 @@
+jax>=0.4.35
+flax>=0.10.0
+optax>=0.2.4
+orbax-checkpoint>=0.10.0
+numpy>=1.26.0
+sentencepiece>=0.2.0
+datasets>=3.0.0
+xxhash>=3.4.0
+pytest>=8.0.0

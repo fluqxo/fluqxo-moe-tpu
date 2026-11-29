@@ -1,0 +1,57 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+# Checkpoints, model weights, and tokenizer binaries
+checkpoints/
+ckpt*/
+orbax_ckpt*/
+runs/
+outputs/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.npy
+*.model
+*.spm
+
+# Data shards and datasets
+data/
+shards/
+*.bin
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.arrow
+*.tfrecord
+*.tar.gz
+*.zip
+
+# Logs and local artifacts
+*.log
+wandb/
+tensorboard/
+.DS_Store
+.ipynb_checkpoints/

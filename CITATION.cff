@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Fluqxo-MoE-TPU: Open-Research Sparse Hybrid MoE in JAX/Flax for Cloud TPUs"
+message: "If you use this codebase, architecture presets, or training pipeline in your research, please cite it as below."
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/fluqxo/fluqxo-moe-tpu"
+url: "https://fluqxo.com.br"
+authors:
+  - family-names: "Cerqueira"
+    given-names: "Iuri"
+    affiliation: "Fluqxo"
+    email: "contato@fluqxo.com.br"
+keywords:
+  - mixture-of-experts
+  - multi-head-latent-attention
+  - multi-token-prediction
+  - auxiliary-loss-free
+  - jax
+  - flax
+  - cloud-tpu
+  - portuguese
+  - code-generation
+  - cli-agents
+abstract: >-
+  Open-research JAX/Flax implementation of a Sparse Hybrid Mixture-of-Experts
+  language model combining 3:1 Hybrid Multi-Head Latent Attention (MLA),
+  Auxiliary-Loss-Free expert load balancing, and Multi-Token Prediction (MTP),
+  designed for Google Cloud TPUs with focus on Brazilian Portuguese (PT-BR),
+  software engineering, and verifiable CLI reasoning.
